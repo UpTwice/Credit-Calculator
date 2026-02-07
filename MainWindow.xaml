@@ -1,0 +1,38 @@
+﻿<Window x:Class="Credit_Calculator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Credit_Calculator"
+        mc:Ignorable="d"
+        Title="Credit Score Calculator" Height="700" Width="550" UseLayoutRounding="False" ResizeMode="NoResize">
+    <Grid>
+        <Label Content="Payment History (How many payments have you missed)" HorizontalAlignment="Left" Margin="20,24,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="389"/>
+        <Slider x:Name="slider1" HorizontalAlignment="Left" Margin="20,69,0,0" VerticalAlignment="Top" Width="389" Height="25" ValueChanged="slider1_ValueChanged"/>
+        <TextBox x:Name="debug_text" HorizontalAlignment="Center" Margin="0,550,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="194" Height="83" FontSize="50" IsReadOnly="True" TextAlignment="Center"/>
+        <TextBlock x:Name="payment_history" HorizontalAlignment="Left" Margin="436,56,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Height="29" Width="64" TextAlignment="Center" FontSize="20"/>
+        <Label Content="Payments missed" HorizontalAlignment="Left" Margin="414,24,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="105"/>
+        <Label Content="Length of credit history in years" HorizontalAlignment="Left" Margin="20,204,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="390"/>
+        <Slider x:Name="slider2" HorizontalAlignment="Left" Margin="20,249,0,0" VerticalAlignment="Top" Width="390" Height="25" ValueChanged="slider2_ValueChanged"/>
+        <TextBlock x:Name="history_length" HorizontalAlignment="Left" Margin="436,236,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Height="29" Width="64" TextAlignment="Center" FontSize="20"/>
+        <Label Content="History length" HorizontalAlignment="Left" Margin="414,204,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="106"/>
+        <Label Content="Credit Utilization (Percent of limit used)" HorizontalAlignment="Left" Margin="19,114,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="390"/>
+        <Slider x:Name="slider3" HorizontalAlignment="Left" Margin="19,159,0,0" VerticalAlignment="Top" Width="390" Height="25" ValueChanged="slider3_ValueChanged"/>
+        <TextBlock x:Name="utilization" HorizontalAlignment="Left" Margin="435,146,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Height="29" Width="64" TextAlignment="Center" FontSize="20"/>
+        <Label x:Name="credit_utilization" Content="Percent used" HorizontalAlignment="Left" Margin="413,114,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="106"/>
+        <Label Content="Credit inquiries (In last 6 months)" HorizontalAlignment="Left" Margin="22,294,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="388"/>
+        <Slider x:Name="slider4" HorizontalAlignment="Left" Margin="22,339,0,0" VerticalAlignment="Top" Width="388" Height="25" ValueChanged="slider4_ValueChanged"/>
+        <TextBlock x:Name="inquiries" HorizontalAlignment="Left" Margin="438,326,0,0" TextWrapping="Wrap" Text="TextBlock" VerticalAlignment="Top" Height="29" Width="64" TextAlignment="Center" FontSize="20"/>
+        <Label Content="Inquiries count" HorizontalAlignment="Left" Margin="416,294,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="104"/>
+        <TextBox x:Name="installment" HorizontalAlignment="Left" Margin="178,428,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="50" Height="34" IsReadOnly="True" FontSize="20" TextAlignment="Center"/>
+        <TextBox x:Name="revolving" HorizontalAlignment="Left" Margin="322,428,0,0" TextWrapping="Wrap" Text="TextBox" VerticalAlignment="Top" Width="50" Height="34" IsReadOnly="True" TextAlignment="Center" FontSize="20"/>
+        <Label Content="Installment debt" HorizontalAlignment="Left" Margin="151,398,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="104"/>
+        <Label Content="Revolving debt" HorizontalAlignment="Left" Margin="295,398,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="104"/>
+        <Button x:Name="installmentMinus" Content="-" HorizontalAlignment="Left" Margin="151,428,0,0" VerticalAlignment="Top" Width="21" Height="34" FontSize="20" Click="installmentMinus_Click"/>
+        <Button x:Name="installmentPlus" Content="+" HorizontalAlignment="Left" Margin="234,428,0,0" VerticalAlignment="Top" Width="21" Height="34" FontSize="20" Click="installmentPlus_Click"/>
+        <Button x:Name="revolvingMinus" Content="-" HorizontalAlignment="Left" Margin="295,428,0,0" VerticalAlignment="Top" Width="21" Height="34" FontSize="20" Click="revolvingMinus_Click"/>
+        <Button x:Name="revolvingPlus" Content="+" HorizontalAlignment="Left" Margin="378,428,0,0" VerticalAlignment="Top" Width="21" Height="34" FontSize="20" Click="revolvingPlus_Click"/>
+        <Label Content="Calculated credit score" HorizontalAlignment="Center" Margin="0,491,0,0" VerticalAlignment="Top" Background="#FFD4D1D1" Width="268" Height="44" FontSize="25"/>
+
+    </Grid>
+</Window>
